@@ -1,0 +1,6 @@
+report_id,city,zone,description,severity,status
+R001,Ahmedabad,Paldi,Water entering basement near residential block,High,New
+R002,Ahmedabad,Naroda,Road waterlogging causing slow traffic,Medium,Assigned
+R003,Surat,Katargam,Drain cover blocked and water rising,High,New
+R004,Surat,Udhna,Vehicles moving slowly through knee-deep water,High,New
+R005,Surat,Vesu,Minor waterlogging near parking area,Low,Resolved

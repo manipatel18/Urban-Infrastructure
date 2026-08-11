@@ -1,0 +1,33 @@
+{
+  "name": "FloodGuard AI",
+  "version": "1.0.0",
+  "challenge": "Challenge 7 \u2013 Smart Urban Flooding & Drainage Management System for Ahmedabad-Surat",
+  "domain": "Urban Infrastructure",
+  "cities": [
+    "Ahmedabad",
+    "Surat"
+  ],
+  "technology": {
+    "AI development": "IBM Bob",
+    "LLM": "IBM Granite via IBM watsonx.ai",
+    "Cloud": "IBM Cloud",
+    "UI": "Streamlit",
+    "Language": "Python"
+  },
+  "agents": [
+    "Flood Risk Prediction Agent",
+    "Drainage Maintenance Scheduling Agent",
+    "Real-Time Civic Response Coordination Agent",
+    "Citizen Flood Reporting Agent",
+    "Urban Resilience Dashboard Agent",
+    "Post-Disaster Damage Assessment Agent"
+  ],
+  "entrypoint": "streamlit run app/app.py",
+  "environment_variables": [
+    "IBM_CLOUD_API_KEY",
+    "WATSONX_URL",
+    "WATSONX_PROJECT_ID",
+    "GRANITE_MODEL_ID"
+  ],
+  "note": "Project submission/configuration manifest; not an IBM Cloud deployment descriptor."
+}
